@@ -1,6 +1,3 @@
-> [!IMPORTANT]
-> Jamie will be taking part in the [REAP Conference 2026](https://www.agri-tech-e.co.uk/civicrm/event/info/?reset=1&id=27319#Speakers) as part of the Research Into Practice session on the 4th November 2026. 
-
 Jamie is a bioinformatician interested in plant-pathogen co-evolution, modern plant breeding, and domestication. He uses genomics to accelerate vegetable breeding and deliver new varieties for commercial growers in his role as Knowledge Transfer Partnership Associate, working between the [Earlham Institute](https://www.earlham.ac.uk/) and [Tozer Seeds](https://www.tozerseeds.com/). 
 
 Jamie earned his PhD at the University of Warwick through the Waitrose Collaborative Training Partnership, where he investigated pathogen diversity and developed diagnostic tools for Fusarium wilt. With a background Rothamsted Research and the Eden Project, Jamie now focuses on moving academic research into industry to support British growing.
