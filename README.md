@@ -25,8 +25,8 @@ Jamie also conducts phenotyping assays (field and glasshouse) and molecular work
 
 ## Conferences
 
-- Scheduled / Upcoming: Pike, J. 2027. *Beyond Trait Discovery: Turning Genomic Insights into Commercial Crop Breeding Decisions*. The Festival of Genomics & Biodata, 27–28 January, London, UK. (Note: Scheduled for 28 January 2027, Plant Genomics Stage).
-- 2026: Pike, J. 2026. *Research into Practice: Agricultural Innovation through Academic–Industry Collaboration: Jamie Pike*. Agri-TechE REAP Conference, November, UK.
-- 2026: Pike, J. 2026. *From Sequences to Seeds: Collaborative Genomic Innovation in UK Vegetable Breeding*. Society of Chemical Industry (SCI) 2026 Sydney Andrew Medal Lecture (Medal Awarded to Prof. Rosemary Collier), September, UK.
+- Scheduled / Upcoming: Pike, J. (2027). *Beyond Trait Discovery: Turning Genomic Insights into Commercial Crop Breeding Decisions*. The Festival of Genomics & Biodata, 27–28 January, London, UK. (Note: Scheduled for 28 January 2027, Plant Genomics Stage).
+- Pike, J. (2026). *Research into Practice: Agricultural Innovation through Academic–Industry Collaboration: Jamie Pike*. Agri-TechE REAP Conference, November, UK.
+- Pike, J. (2026). *From Sequences to Seeds: Collaborative Genomic Innovation in UK Vegetable Breeding*. Society of Chemical Industry (SCI) 2026 Sydney Andrew Medal Lecture (Medal Awarded to Prof. Rosemary Collier), September, UK.
 
 
